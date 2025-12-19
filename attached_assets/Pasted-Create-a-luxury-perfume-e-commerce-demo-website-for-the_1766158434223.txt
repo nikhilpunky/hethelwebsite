@@ -1,0 +1,146 @@
+Create a luxury perfume e-commerce demo website for the brand “Chethel Perfume”.
+This is a frontend-only demo (no payments, no cart logic, no backend).
+
+Brand & Visual Identity
+
+Theme: Ultra-premium, luxury, sensual
+
+Primary background: Pure black matte (#000000 / deep charcoal)
+
+Accent colors:
+
+Teal / Cyan gradient from the logo
+
+Subtle silver highlights
+
+Overall feel: High-end perfume brand (Playboy / Dior / Tom Ford style)
+
+Hero Section
+
+Full-screen hero with black matte background
+
+Centered Chethel Perfume logo with soft teal glow
+
+Minimal headline text:
+
+“Luxury in Every Drop”
+
+Subtle animated light shimmer (very slow, premium)
+
+No clutter
+
+Product Showcase Section
+
+Grid of perfume bottles (3–6 products)
+
+Bottle design:
+
+Black matte glass perfume bottle
+
+Metallic teal/silver accents
+
+Bottle head/cap inspired by Playboy bunny face silhouette
+
+Abstract, classy, non-cartoon
+
+Minimal line-art style
+
+Each product card:
+
+Hover effect: soft glow + slight lift
+
+Product name
+
+Short tagline (e.g., Midnight Oud, Velvet Noir)
+
+“View Details” button (no functionality)
+
+Product Detail (Demo Modal or Section)
+
+Large bottle render on dark background
+
+Description text (luxury tone)
+
+Notes section:
+
+Top Notes
+
+Heart Notes
+
+Base Notes
+
+“Coming Soon” button (disabled)
+
+About the Brand Section
+
+Dark background with subtle gradient
+
+Text:
+
+Story of Chethel Perfume
+
+Focus on elegance, mystery, night luxury
+
+Use serif + modern sans-serif font pairing
+
+Design & UI Style
+
+Glassmorphism ONLY for:
+
+Cards
+
+Modals
+
+Smooth micro-animations:
+
+Fade-in
+
+Slight parallax
+
+No bright whites
+
+No loud colors
+
+Everything should feel expensive, calm, confident
+
+Footer
+
+Black matte footer
+
+Minimal links:
+
+About
+
+Collection
+
+Contact
+
+Social icons in teal outline
+
+Copyright text
+
+Technical Requirements
+
+Use React + Vite
+
+Tailwind CSS
+
+Responsive (mobile + desktop)
+
+No backend
+
+No cart
+
+No payment
+
+Demo-only visuals
+
+Important Constraints
+
+Do NOT use stock e-commerce templates
+
+Do NOT add unnecessary animations
+
+Keep spacing generous
+
+Luxury > features
