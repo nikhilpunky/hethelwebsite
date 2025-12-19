@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-export function AboutSection() {
+function AboutSection() {
   return (
     <section className="py-32 px-4 bg-gradient-to-b from-black to-gray-950 relative overflow-hidden">
       {/* Abstract Background Element */}
@@ -31,7 +31,7 @@ export function AboutSection() {
           className="space-y-6 text-lg font-light text-gray-300 leading-relaxed"
         >
           <p>
-            <span className="text-primary font-serif italic text-2xl mr-1">Chethel</span> was born from a desire to capture the uncapturable. The fleeting moment of a stolen glance, the silence of midnight, the electric charge of attraction.
+            <span className="text-primary font-serif italic text-2xl mr-1">Hethel</span> was born from a desire to capture the uncapturable. The fleeting moment of a stolen glance, the silence of midnight, the electric charge of attraction.
           </p>
           <p>
             We do not create perfumes; we distill emotions into liquid form. Our scents are designed for those who walk in confidence and leave an unforgettable impression.
@@ -44,3 +44,5 @@ export function AboutSection() {
     </section>
   );
 }
+
+export default AboutSection;

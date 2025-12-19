@@ -1,12 +1,12 @@
 import { Facebook, Instagram, Twitter } from "lucide-react";
 
-export function Footer() {
+function Footer() {
   return (
     <footer className="bg-black border-t border-white/5 py-16 px-4">
       <div className="max-w-7xl mx-auto flex flex-col items-center justify-between space-y-12">
         
         <div className="text-center">
-          <h2 className="font-display text-2xl tracking-[0.2em] text-white uppercase mb-2">Chethel</h2>
+          <h2 className="font-display text-2xl tracking-[0.2em] text-white uppercase mb-2">Hethel</h2>
           <span className="font-serif italic text-primary/60 text-sm">Paris • London • New York</span>
         </div>
 
@@ -31,7 +31,7 @@ export function Footer() {
 
         <div className="text-center pt-8 border-t border-white/5 w-full">
           <p className="text-gray-600 text-xs font-light">
-            © {new Date().getFullYear()} Chethel Perfume. All rights reserved. <br />
+            © {new Date().getFullYear()} Hethel Perfume. All rights reserved. <br />
             Designed for the exceptional.
           </p>
         </div>
@@ -39,3 +39,5 @@ export function Footer() {
     </footer>
   );
 }
+
+export default Footer;

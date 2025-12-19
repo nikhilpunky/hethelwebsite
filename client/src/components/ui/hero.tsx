@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import heroBg from "@assets/generated_images/luxury_black_matte_hero_background_with_teal_glow.png";
 
-export function Hero() {
+function Hero() {
   return (
     <div className="relative w-full h-screen overflow-hidden bg-background flex items-center justify-center">
       {/* Background Image with Overlay */}
@@ -22,7 +22,7 @@ export function Hero() {
           className="mb-6"
         >
           <h1 className="font-display text-5xl md:text-7xl lg:text-9xl tracking-[0.2em] text-foreground uppercase mix-blend-overlay opacity-90">
-            Chethel
+            Hethel
           </h1>
           <h2 className="font-serif text-2xl md:text-3xl text-primary/80 tracking-widest mt-2 uppercase">
             Perfume
@@ -57,3 +57,5 @@ export function Hero() {
     </div>
   );
 }
+
+export default Hero;

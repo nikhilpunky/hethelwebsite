@@ -33,9 +33,10 @@ export function ProductCard({ name, tagline, image, price, description, notes }:
             {/* Image Container */}
             <div className="relative w-full aspect-square mb-6 flex items-center justify-center">
               <div className="absolute inset-0 bg-primary/5 rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
-              <img 
-                src={image} 
-                alt={name} 
+              <img
+                src={image}
+                alt={name}
+                loading="lazy"
                 className="w-full h-full object-contain relative z-10 drop-shadow-2xl transition-transform duration-700 group-hover:scale-105"
               />
             </div>
@@ -68,7 +69,7 @@ export function ProductCard({ name, tagline, image, price, description, notes }:
           {/* Left: Image */}
           <div className="relative bg-gradient-to-b from-gray-900 to-black p-12 flex items-center justify-center">
              <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent opacity-50" />
-             <img src={image} alt={name} className="w-full max-w-sm drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative z-10" />
+             <img src={image} alt={name} loading="lazy" className="w-full max-w-sm drop-shadow-[0_20px_50px_rgba(0,0,0,0.8)] relative z-10" />
           </div>
 
           {/* Right: Details */}

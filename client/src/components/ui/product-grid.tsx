@@ -60,7 +60,7 @@ const products = [
   }
 ];
 
-export function ProductGrid() {
+function ProductGrid() {
   return (
     <section className="py-32 px-4 bg-background relative z-10">
       <div className="max-w-7xl mx-auto">
@@ -94,3 +94,5 @@ export function ProductGrid() {
     </section>
   );
 }
+
+export default ProductGrid;
